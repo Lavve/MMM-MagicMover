@@ -14,17 +14,15 @@ const config = [
       }
     },
     plugins: {
-      ...eslintPluginStylistic.configs['all-flat'].plugins
+      ...eslintPluginStylistic.configs.all.plugins
     },
     rules: {
       ...eslintConfigs.all.rules,
-      ...eslintPluginStylistic.configs['all-flat'].rules,
-      '@stylistic/array-element-newline': ['error', 'consistent'],
+      ...eslintPluginStylistic.configs.all.rules,
       '@stylistic/comma-dangle': ['error', 'only-multiline'],
       '@stylistic/dot-location': ['error', 'property'],
-      '@stylistic/function-call-argument-newline': ['error', 'consistent'],
-      '@stylistic/function-paren-newline': ['error', 'consistent'],
       '@stylistic/indent': ['error', 2],
+      '@stylistic/list-style': ['error', {overrides: {'{}': {singleLine: {spacing: 'never'}}}}],
       '@stylistic/no-extra-parens': ['error', 'functions'],
       '@stylistic/padded-blocks': ['error', 'never'],
       '@stylistic/quote-props': ['error', 'as-needed'],
