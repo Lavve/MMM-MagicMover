@@ -21,7 +21,7 @@
   "homepage": "https://github.com/Lavve/MMM-MagicMover#readme",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@stylistic/eslint-plugin": "^5.10.0",
+    "@stylistic/eslint-plugin": "^6.1.0",
     "eslint": "^10.0.3",
     "globals": "^17.4.0"
   },
